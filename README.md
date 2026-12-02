@@ -29,6 +29,7 @@ Course materials & assignment specs: https://github.com/vesavvo/design_patterns
 | 18 | Prototype — Book recommendation system (deep cloning) | Creational | [Assignment18_Prototype](Assignment18_Prototype) | `javac *.java && java Main` |
 | 19 | Mediator — Chat app with three client windows (JavaFX) | Behavioral | [Assignment19_Mediator](Assignment19_Mediator) | Maven — see its README |
 | 20 | Iterator — Fibonacci sequence generator (computed sequence) | Behavioral | [Assignment20_Iterator](Assignment20_Iterator) | `javac *.java && java Main` |
+| 21 | Facade — API facade (HTTP request, response and JSON parsing behind one method) | Structural | [Assignment21_Facade](Assignment21_Facade) | Maven — see its README |
 
 Assignments 01–10, 12–15, 18 and 20 are self-contained Java solutions (plain `javac` / `java`, no
 build tool), each with its own README describing the pattern and its roles.
@@ -44,6 +45,9 @@ JavaFX. Open its folder in IntelliJ IDEA and run `rpgmap.Main`, or see its READM
 
 **Assignment 19 is a Maven project as well**, because the chat clients are
 JavaFX windows. Open its folder in IntelliJ IDEA and run `chat.Main`, or see its README.
+
+**Assignment 21 is also a Maven project**, because it uses the JSON.simple
+library. Open its folder in IntelliJ IDEA and run `facade.Main`, or see its README.
 
 **Assignment 16 is returned as a PDF report.** Its folder contains the report and
 only the new classes; the original Refactoring Guru files it extends are licensed
