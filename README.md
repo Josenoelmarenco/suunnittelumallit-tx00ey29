@@ -28,8 +28,9 @@ Course materials & assignment specs: https://github.com/vesavvo/design_patterns
 | 17 | Flyweight — RPG map rendered with shared tile graphics (JavaFX) | Structural | [Assignment17_Flyweight](Assignment17_Flyweight) | Maven — see its README |
 | 18 | Prototype — Book recommendation system (deep cloning) | Creational | [Assignment18_Prototype](Assignment18_Prototype) | `javac *.java && java Main` |
 | 19 | Mediator — Chat app with three client windows (JavaFX) | Behavioral | [Assignment19_Mediator](Assignment19_Mediator) | Maven — see its README |
+| 20 | Iterator — Fibonacci sequence generator (computed sequence) | Behavioral | [Assignment20_Iterator](Assignment20_Iterator) | `javac *.java && java Main` |
 
-Assignments 01–10, 12–15 and 18 are self-contained Java solutions (plain `javac` / `java`, no
+Assignments 01–10, 12–15, 18 and 20 are self-contained Java solutions (plain `javac` / `java`, no
 build tool), each with its own README describing the pattern and its roles.
 
 **Assignment 11 is the exception.** It extends the teacher's JavaFX example
